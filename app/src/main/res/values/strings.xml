@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TallerSharedPreferences</string>
+    <string-array name="categorias_anime">
+        <item>Categorias</item>
+        <item>Deportes</item>
+        <item>Cine</item>
+        <item>Música</item>
+    </string-array>
+</resources>
